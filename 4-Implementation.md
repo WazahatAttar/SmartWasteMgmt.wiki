@@ -157,3 +157,5 @@ In the AWS management console, navigate to AWS IAM.
 We have used HTML and JavaScript to create a simple app, that displays the distance in real time
 ### - fetch latest data from the gateway.
 Simplified HTTP Client Request is used to call the API
+
+# WebApp Link: https://shahdharmil.github.io/
