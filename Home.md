@@ -1,7 +1,7 @@
 #  Smart Waste Management system using AWS IOT Core, DynamoDB, and Arduino microcontroller
 
 
-## Project Authors:
+## Project Authors (Group 7):
 
 Rishab Parekh-_hr8687_
 
